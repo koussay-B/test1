@@ -1,0 +1,9 @@
+// TODO : add request permisstion of the notifications and start using it instead of usinf a sound
+// TODO : add when action url to notifcation when you add new compain for the user it takes that use to that compain info 
+// TODO : add useSidebar that can coolaps the side bar when we need  like exmple while passing the test or when we wann 
+//lets add test for the user ,he can see tests with status old mean passed or incoming  
+// add the test passing system and follow all the rules like the timer and he can not navigate and he try to leave he show him danger alert
+//
+// make sure use the notifcation services to notify the user for importing things like new test or new compain ... 
+// also add cerifications that the use can have ,after he has passed the tests 
+
